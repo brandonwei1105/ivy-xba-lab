@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ivy xBA Lab</title>
+<style>
+:root { --bg:#eef2ef; --panel:#fff; --ink:#14211c; --muted:#5d6b65; --line:#d5ddd8; --accent:#2f6fb3; color-scheme: light dark; }
+@media (prefers-color-scheme: dark) { :root { --bg:#0d1513; --panel:#131e1b; --ink:#e5eee9; --muted:#93a39c; --line:#26342f; --accent:#6ea8e8; } }
+body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.55 "IBM Plex Sans", system-ui, sans-serif; }
+.wrap { max-width:860px; margin:0 auto; padding:48px 20px 64px; }
+.eyebrow { font:12px ui-monospace, Menlo, monospace; letter-spacing:.08em; text-transform:uppercase; color:var(--accent); }
+h1 { font:700 clamp(2.4rem,7vw,3.4rem)/1 "Barlow Condensed","Arial Narrow",sans-serif; text-transform:uppercase; margin:8px 0 12px; }
+p { color:var(--muted); max-width:64ch; margin:0 0 28px; }
+a.card { display:block; background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:18px 20px; margin-bottom:14px; color:inherit; text-decoration:none; }
+a.card:hover, a.card:focus-visible { border-color:var(--accent); outline:none; }
+a.card b { font:600 1.4rem "Barlow Condensed","Arial Narrow",sans-serif; text-transform:uppercase; display:block; }
+a.card span { color:var(--muted); font-size:14px; }
+footer { margin-top:28px; font-size:13px; color:var(--muted); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="eyebrow">Ivy League · TrackMan · 2023–2026</div>
+  <h1>Ivy xBA Lab</h1>
+  <p>An expected batting average (xBA) model built on TrackMan batted-ball data from all eight Ivy League teams, with three interactive pages built on top of it.</p>
+  <a class="card" href="ivy_spray_lab.html"><b>Ivy Spray Lab</b><span>Every tracked ball in play on the field, the model's hit-probability landscape, a luck chart and team BA vs. xBA.</span></a>
+  <a class="card" href="ivy_xba_leaderboard.html"><b>Ivy xBA Leaderboard</b><span>Hitters ranked by xBA by season or 2023–26 combined, with BA − xBA gaps, strikeout rate, exit velocity and tracking coverage.</span></a>
+  <a class="card" href="columbia_report_cards.html"><b>Columbia Hitter Report Cards</b><span>One page per Columbia hitter: percentile ranks, spray chart, strike-zone maps, pitch-type and platoon splits, season trend.</span></a>
+  <footer>Model: gradient boosting on exit velocity, launch angle and spray direction; scored out of sample. Built by Brandon Wei.</footer>
+</div>
+</body>
+</html>
